@@ -81,4 +81,4 @@ nva_loading/
 
 ## Support
 * **Store:** https://nva-studio.store
-* **Discord:** https://discord.gg
+* **Discord:** https://discord.gg/RpmfNkMaTZ
