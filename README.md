@@ -1,84 +1,40 @@
-# nva_loading — Modern FiveM Frosted-Glass Loading Screen
+# nva_loading
 
-A sleek, lightweight, zero-dependency FiveM loading screen styled to match the **NVA Studio** UI aesthetic. Features an auto-cycling left sidebar (**News, Rules, Team Categories, and Keybinds**), a centered server title with social links, a minimal glass loading progress tab, and a subtle background audio player with volume control and `Spacebar` mute.
+A sleek, zero-dependency FiveM loading screen styled to match the **NVA Studio** UI aesthetic. Built 100% standalone with single-file configuration (`html/config.js`), an auto-cycling info sidebar, a minimal glass loading tab, and automatic suppression of FiveM's native bottom-right spinner.
+
+![nva_loading Preview](https://nva-studio.store/loadingscreen.png)
+
+> **More FiveM Resources:** Check out our full suite of optimized standalone & framework-bridged menus (`nva_lib`, `nva_chat`, `nva_leo`, `nva_admin`, `nva_menu`, `nva_dev`) at **[nva-studio.store](https://nva-studio.store/)** or join our **[Discord](https://discord.gg/RpmfNkMaTZ)**.
+
+[![NVA Studio Store](https://nva-studio.store/button-nva-studio-discord.png)](https://nva-studio.store) 
+[![NVA Studio Discord](https://nva-studio.store/button-nva-studio-store.png)](https://discord.gg/RpmfNkMaTZ)
 
 ---
 
-## Requirements
-* **None** — 100% Standalone (`0.00ms` runtime after spawn). Does not require `nva_lib` or any framework.
+## Features
 
----
-
-## Folder Structure
-```text
-nva_loading/
-├── fxmanifest.lua
-├── client.lua
-└── html/
-    ├── index.html
-    ├── config.js           <-- Edit everything here
-    ├── style.css
-    ├── app.js
-    ├── backgrounds/        <-- Place .png/.jpg/.webp images or .mp4/.webm video here
-    └── music/              <-- Place .mp3 or .ogg audio files here
-```
+* **100% Standalone (`0.00ms` post-spawn):** No dependencies required (`nva_lib` not needed).
+* **Single-File Configuration (`html/config.js`):** Customize server name, accent color, social pills, background media, rules, categorized staff team, keybinds, and music in one place.
+* **Auto-Cycling Left Sidebar:** Smoothly cycles through **News** (with optional banner images), **Rules**, **Categorized Team** (*Ownership, Management, Developers*), and **Keys**—or click any tab manually.
+* **Slideshow & Video Backgrounds:** Supports multi-image Ken Burns slideshows (`.png`, `.jpg`, `.webp`) or looping local background videos (`.mp4`, `.webm`).
+* **Minimal Audio Control:** Subtle `-20 dB` default volume, volume slider, and `SPACE` mute/unmute toggle (`.mp3` and `.ogg` supported).
+* **Clean Loading & Spawn Transition:** Minimal frosted-glass progress tab, automatic suppression of FiveM's default busy spinner (`sv_showBusySpinnerOnLoadingScreen`), and radar reset upon spawn.
 
 ---
 
 ## Installation
-1. Place the `nva_loading` folder inside your server's `resources` directory.
-2. Add `ensure nva_loading` to your `server.cfg`:
+
+1. Download or clone `nva_loading` into your server's `resources` folder.
+2. Disable any existing loading screen resource in `server.cfg` and add:
    ```cfg
    ensure nva_loading
    ```
-3. *(Important)* If you have another loading screen resource in your `server.cfg` (such as `loadscreen` or `qb-loading`), disable or remove it so `nva_loading` takes over cleanly.
-4. Open `nva_loading/html/config.js` to customize your server name, accent color, backgrounds, rules, team categories, keybinds, and music.
+3. Open `nva_loading/html/config.js` to customize your server branding, rules, team, and media.
+4. *(Optional)* Drop custom images/videos into `html/backgrounds/` and audio files into `html/music/`, list them in `html/config.js`, and run `refresh` in your server console.
 
 ---
 
-## Adding Custom Backgrounds & Music
+## Support & Community
 
-### 1. Custom Background Images or Video
-* Drop your images (`.png`, `.jpg`, `.webp`) or video (`.mp4`, `.webm`) into `nva_loading/html/backgrounds/`.
-* Reference them in `html/config.js` (paths are relative to `html/`):
-  ```javascript
-  background: {
-      mode: "slideshow", // 'slideshow' or 'video'
-      slideshowIntervalMs: 8000,
-      images: [
-          "backgrounds/bg.png",
-          "backgrounds/bg2.jpg"
-      ],
-      videoFile: "backgrounds/intro.mp4"
-  },
-  ```
-
-### 2. Custom Background Music
-* Drop your audio files (`.mp3` or `.ogg`) into `nva_loading/html/music/`.
-* Reference them in `html/config.js`:
-  ```javascript
-  music: {
-      enabled: true,
-      autoplay: true,
-      defaultVolume: 0.08, // 0.0 to 1.0 (0.08 = ~ -20 dB subtle volume)
-      tracks: [
-          { file: "music/track1.mp3" },
-          { file: "music/track2.ogg" }
-      ]
-  }
-  ```
-* **Important:** Whenever you add new image, video, or audio files to `html/backgrounds/` or `html/music/`, run **`refresh`** in your server console so FiveM indexes the new files.
-
----
-
-## Controls & Automatic Shutdown
-* **`SPACE`** — Mute or unmute background audio during loading.
-* **Volume Slider (Bottom-Right)** — Adjust background audio volume on the fly.
-* **Sidebar Tabs (`NEWS`, `RULES`, `TEAM`, `KEYS`)** — Automatically cycles every `7` seconds (`sidebarCycleSeconds` in `config.js`) or can be clicked manually anytime.
-* **Clean Radar Reset:** Automatically shuts down the loading NUI upon `playerSpawned` and resets the GTA radar/minimap state (`SetBigmapActive(false, false)`).
-
----
-
-## Support
-* **Store:** https://nva-studio.store
-* **Discord:** https://discord.gg/RpmfNkMaTZ
+* **Store:** [nva-studio.store](https://nva-studio.store)
+* **Discord:** [discord.gg/EA79urgkv](https://discord.gg/RpmfNkMaTZ)
