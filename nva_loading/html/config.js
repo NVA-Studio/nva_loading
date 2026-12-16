@@ -1,15 +1,15 @@
 const LoadingConfig = {
     // Center Hero Branding
-    serverName: "NVA ROLEPLAY",
-    serverSub: "ROLEPLAY", // Highlighted second word
-    subtitle: "Serious roleplay, custom systems, and 0.00ms optimized performance.",
+    serverName: "NVA Studio",
+    serverSub: "Loading Screen",
+    subtitle: "Development Server, custom systems, and 0.00ms optimized performance.",
     accentColor: "#38bdf8",
 
     // Social / Info Pills under the center title
     socials: [
-        { label: "Discord", url: "discord.gg/EA79urgkv", icon: "discord" },
-        { label: "Store",   url: "nva-studio.store",    icon: "store" },
-        { label: "YouTube", url: "@NVAStudio",          icon: "youtube" }
+        { label: "DISCORD", url: "discord.gg/EA79urgkv" },
+        { label: "STORE",   url: "nva-studio.store" },
+        { label: "YOUTUBE", url: "@sakinaahhh" }
     ],
 
     // Background: 'slideshow' | 'video'
@@ -17,51 +17,85 @@ const LoadingConfig = {
         mode: "slideshow",
         slideshowIntervalMs: 8000,
         images: [
-            "backgrounds/bg1.jpg",
-            "backgrounds/bg2.jpg",
-            "backgrounds/bg3.jpg"
+            "backgrounds/bg.png"
         ],
         videoFile: "backgrounds/intro.mp4"
     },
 
-    // Top-Left: Server News & Announcements (Optional image per card)
+    // Left Sidebar Auto-Cycle Speed (seconds per tab, 0 = manual only)
+    sidebarCycleSeconds: 7,
+
+    // Left Sidebar Tab 1: Server News
     news: [
         {
             title: "Welcome to Season 1",
-            image: "backgrounds/bg1.jpg", // Leave "" for text-only card
+            image: "backgrounds/banner.png",
             text: "Explore custom departments, player-owned businesses, and optimized gameplay."
         },
         {
-            title: "NVA Suite Live",
+            title: "Updates",
             image: "",
-            text: "Featuring custom LEO dispatch, Discord role chat tags, and sleek menus."
+            text: "New custom LEO Menu, chat tags, and other menus."
         }
     ],
 
-    // Bottom-Left: Staff Team
-    staff: [
-        { name: "NVA Studio", role: "Owner",     color: "#f43f5e" },
-        { name: "Server Lead", role: "Head Admin", color: "#fb923c" },
-        { name: "Core Dev",    role: "Developer",  color: "#38bdf8" }
+    // Left Sidebar Tab 2: Server Rules Template
+    rules: [
+        { num: "01", title: "Respect All Players", desc: "Zero tolerance for hate speech, slurs, harassment, or toxic behavior in-game or in Discord." },
+        { num: "02", title: "Value Your Life (NVL)", desc: "Act realistically when threatened with lethal force or outnumbered." },
+        { num: "03", title: "No RDM or VDM", desc: "Do not attack players or use vehicles as weapons without valid roleplay initiation." },
+        { num: "04", title: "No Metagaming", desc: "Never use Discord, streams, or external info for in-character advantage." },
+        { num: "05", title: "Stay In Character", desc: "Keep OOC talk out of voice chat. Use /report or F7 if an issue occurs." },
+        { num: "06", title: "No Exploiting or Cheating", desc: "Using third-party menus, dupes, or map glitches results in a permanent ban." }
     ],
 
-    // Top-Right: Keybinds & Rules Quick List
+    // Left Sidebar Tab 3: Team Categories
+    team: [
+        {
+            category: "Ownership",
+            members: [
+                { name: "[Name]", role: "Owner",    color: "#f43f5e" },
+                { name: "[Name]", role: "Owner",    color: "#f43f5e" },
+                { name: "[Name]", role: "Co-Owner", color: "#fb7185" }
+            ]
+        },
+        {
+            category: "Management",
+            members: [
+                { name: "[Name]", role: "Civilian Operations Manager", color: "#38bdf8" },
+                { name: "[Name]", role: "Department Manager", color: "#38bdf8" },
+                { name: "[Name]", role: "Development Manager", color: "#38bdf8" },
+                { name: "[Name]", role: "Staff Manager", color: "#38bdf8" }
+            ]
+        },
+        {
+            category: "Developers",
+            members: [
+                { name: "[Name]", role: "Lead Developer", color: "#38bdf8" },
+                { name: "[Name]", role: "Asset Developer",      color: "#60a5fa" },
+                { name: "[Name]", role: "Script Developer",      color: "#60a5fa" },
+                { name: "[Name]", role: "EUP Developer",      color: "#60a5fa" },
+
+            ]
+        }
+    ],
+
+    // Left Sidebar Tab 4: Quick Controls
     keybinds: [
-        { key: "F1", action: "Player & Vehicle Menu" },
-        { key: "F6", action: "LEO / Admin Suite" },
-        { key: "F7", action: "Submit Player Report" },
-        { key: "T",  action: "Open Server Chat" },
-        { key: "SPACE", action: "Pause / Play Music" }
+        { key: "F1",    action: "Player & Vehicle Menu" },
+        { key: "F4",    action: "LEO Interaction Menu" },
+        { key: "F7",    action: "Call for staff or use /report [reason]" },
+        { key: "T",     action: "Open Server Chat" },
+        { key: "SPACE", action: "Pause / Resume Audio" }
     ],
 
-    // Bottom-Right: Music Player (Drop .mp3 or .ogg files into html/music/)
-    // NOTE: Local .mp3/.ogg files are recommended because YouTube blocks embedding on most copyrighted songs!
+    // Minimal Audio Player (Drop .mp3 or .ogg files into html/music/)
     music: {
         enabled: true,
         autoplay: true,
         defaultVolume: 0.08, // ~ -20 dB subtle background volume
         tracks: [
-            { title: "Midnight Cruise", artist: "NVA Audio", file: "music/track1.mp3" }
+            { file: "music/track1.mp3" }
         ]
     }
 };
