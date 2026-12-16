@@ -4,7 +4,7 @@ lua54 'yes'
 
 name 'nva_loading'
 author 'NVA Studio'
-description 'Modern Frosted-Glass FiveM Loading Screen with Music Player & Tabs'
+description 'Modern FiveM Loading Screen'
 version '1.0.0'
 
 loadscreen 'html/index.html'
@@ -21,3 +21,4 @@ files {
 }
 
 client_script 'client.lua'
+server_script 'server.lua'
