@@ -6,8 +6,11 @@ A sleek, zero-dependency FiveM loading screen styled to match the **NVA Studio**
 
 > **More FiveM Resources:** Check out our full suite of optimized standalone & framework-bridged menus (`nva_lib`, `nva_chat`, `nva_leo`, `nva_admin`, `nva_menu`, `nva_dev`) at **[nva-studio.store](https://nva-studio.store/)** or join our **[Discord](https://discord.gg/RpmfNkMaTZ)**.
 
-[![NVA Studio Store](https://nva-studio.store/button-nva-studio-discord.png)](https://nva-studio.store) 
-[![NVA Studio Discord](https://nva-studio.store/button-nva-studio-store.png)](https://discord.gg/RpmfNkMaTZ)
+<p align="left">
+  <a href="https://nva-studio.store/"><img src="https://nva-studio.store/button-nva-studio-store.png" alt="NVA Studio Store" height="144"></a>
+  &nbsp;
+  <a href="https://discord.gg/RpmfNkMaTZ"><img src="https://nva-studio.store/button-nva-studio-discord.png" alt="NVA Studio Discord" height="144"></a>
+</p>
 
 ---
 
@@ -36,5 +39,5 @@ A sleek, zero-dependency FiveM loading screen styled to match the **NVA Studio**
 
 ## Support & Community
 
-* **Store:** [nva-studio.store](https://nva-studio.store)
-* **Discord:** [discord.gg/EA79urgkv](https://discord.gg/RpmfNkMaTZ)
+* **Store:** [nva-studio.store](https://nva-studio.store/)
+* **Discord:** [discord.gg/RpmfNkMaTZ](https://discord.gg/RpmfNkMaTZ)
