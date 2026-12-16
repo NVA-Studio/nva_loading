@@ -23,7 +23,7 @@ const LoadingConfig = {
     },
 
     // Left Sidebar Auto-Cycle Speed (seconds per tab, 0 = manual only)
-    sidebarCycleSeconds: 7,
+    sidebarCycleSeconds: 8,
 
     // Left Sidebar Tab 1: Server News
     news: [
