@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nva_loading</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background -->
+    <div id="bg-layer">
+        <div id="bg-slideshow"></div>
+        <video id="bg-video" class="hidden" autoplay loop muted playsinline></video>
+    </div>
+    <div class="bg-vignette"></div>
+
+    <!-- 3-Column Reference Layout -->
+    <main class="hud-grid">
+        <!-- LEFT COLUMN: Server News + Staff Team -->
+        <aside class="col-left">
+            <div class="glass-panel news-panel">
+                <div class="panel-title">
+                    <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg>
+                    <span>Server News</span>
+                </div>
+                <div id="news-list" class="news-list"></div>
+            </div>
+
+            <div class="glass-panel staff-panel">
+                <div class="panel-title">
+                    <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/></svg>
+                    <span>Staff Team</span>
+                </div>
+                <div id="staff-list" class="staff-list"></div>
+            </div>
+        </aside>
+
+        <!-- CENTER COLUMN: Hero Title + Bottom Circular Loader -->
+        <section class="col-center">
+            <div class="hero-spacer"></div>
+
+            <div class="hero-center">
+                <h1 class="hero-title">
+                    <span id="hero-main">NVA</span> <span id="hero-accent" class="accent-text">ROLEPLAY</span>
+                </h1>
+                <p id="hero-sub" class="hero-sub"></p>
+                <div id="social-row" class="social-row"></div>
+            </div>
+
+            <!-- Bottom-Center Circular Progress Pill -->
+            <div class="glass-panel loader-pill">
+                <div class="ring-wrap">
+                    <svg class="progress-ring" viewBox="0 0 44 44">
+                        <circle class="ring-bg" cx="22" cy="22" r="18"></circle>
+                        <circle id="ring-fill" class="ring-fill" cx="22" cy="22" r="18"></circle>
+                    </svg>
+                    <span id="load-percent">0%</span>
+                </div>
+                <div class="loader-text">
+                    <div class="loader-heading">Loading</div>
+                    <div id="load-status" class="loader-sub">Connecting to server...</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RIGHT COLUMN: Keybinds + Music Player Card -->
+        <aside class="col-right">
+            <div class="glass-panel binds-panel">
+                <div class="panel-title">
+                    <svg viewBox="0 0 24 24"><path d="M4 7h16v10H4zM8 11h.01M12 11h.01M16 11h.01M9 14h6"/></svg>
+                    <span>Quick Controls</span>
+                </div>
+                <div id="binds-list" class="binds-list"></div>
+            </div>
+
+            <div id="music-card" class="glass-panel music-panel">
+                <div class="music-head">
+                    <div>
+                        <div id="track-title" class="track-title">No Track Loaded</div>
+                        <div id="track-artist" class="track-artist">Add .mp3 in html/music/</div>
+                    </div>
+                    <div class="vol-wrap">
+                        <svg viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4V5zM15.5 8.5a5 5 0 010 7"/></svg>
+                        <input type="range" id="vol-slider" min="0" max="1" step="0.01" value="0.08">
+                    </div>
+                </div>
+
+                <!-- Timeline Bar -->
+                <div class="timeline-wrap">
+                    <input type="range" id="seek-slider" min="0" max="100" step="0.1" value="0">
+                    <div class="time-row">
+                        <span id="time-cur">0:00</span>
+                        <span id="time-dur">0:00</span>
+                    </div>
+                </div>
+
+                <!-- Transport Controls -->
+                <div class="transport-row">
+                    <button type="button" id="btn-prev" class="t-btn" title="Previous">
+                        <svg viewBox="0 0 24 24"><path d="M6 6v12M18 6l-9 6 9 6V6z"/></svg>
+                    </button>
+                    <button type="button" id="btn-play" class="t-btn play" title="Play / Pause (Space)">
+                        <svg id="icon-play" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+                    </button>
+                    <button type="button" id="btn-next" class="t-btn" title="Next">
+                        <svg viewBox="0 0 24 24"><path d="M18 6v12M6 6l9 6-9 6V6z"/></svg>
+                    </button>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <audio id="audio-player" preload="auto"></audio>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
