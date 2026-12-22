@@ -7,9 +7,9 @@ const LoadingConfig = {
 
     // Social / Info Pills under the center title
     socials: [
-        { label: "DISCORD", url: "discord.gg/EA79urgkv" },
+        { label: "DISCORD", url: "discord.gg/RpmfNkMaTZ" },
         { label: "STORE",   url: "nva-studio.store" },
-        { label: "YOUTUBE", url: "@sakinaahhh" }
+        { label: "YOUTUBE", url: "@NextVisionaryArts" }
     ],
 
     // Background: 'slideshow' | 'video'
@@ -94,8 +94,8 @@ const LoadingConfig = {
         enabled: true,
         autoplay: true,
         defaultVolume: 0.08, // ~ -20 dB subtle background volume
-        tracks: [
-            { file: "music/track1.mp3" }
-        ]
+        // No music is included. Add your own (only music you have the rights to), e.g.:
+        // tracks: [ { file: "music/my-song.mp3" }, { file: "music/another.ogg" } ]
+        tracks: []
     }
 };

@@ -35,9 +35,28 @@ A sleek, zero-dependency FiveM loading screen styled to match the **NVA Studio**
 3. Open `nva_loading/html/config.js` to customize your server branding, rules, team, and media.
 4. *(Optional)* Drop custom images/videos into `html/backgrounds/` and audio files into `html/music/`, list them in `html/config.js`, and run `refresh` in your server console.
 
+> **Music isn't included.** Add your own `.mp3` or `.ogg` files to `html/music/` and list them under `music.tracks` in `html/config.js`. Only use music you have the rights to. With no tracks listed, the audio player stays hidden.
+
 ---
 
-## Support & Community
+## License
 
-* **Store:** [nva-studio.store](https://nva-studio.store/)
-* **Discord:** [discord.gg/RpmfNkMaTZ](https://discord.gg/RpmfNkMaTZ)
+**nva_loading is free, but it is not open source.** It's released under the
+[NVA Studio Free Resource License](LICENSE). In short:
+
+- ✅ Use it on servers you own or run, including servers that make money, and change it for your own server.
+- ❌ Don't sell it, put it in anything paid, re-upload it anywhere else, or remove the credits.
+- ❌ Don't claim it as your own or use the NVA Studio name or logo for your own products.
+
+Want to share it? Link to this repository or to [nva-studio.store/products/loading-screen](https://nva-studio.store/products/loading-screen).
+Questions or permission requests: [Discord](https://discord.gg/RpmfNkMaTZ).
+
+The default background images are NVA Studio artwork. Replace them with your own, but don't reuse them in other products.
+
+## Links
+
+- **Store:** [nva-studio.store/products/loading-screen](https://nva-studio.store/products/loading-screen)
+- **Docs:** [nva-studio.store/docs/loading-screen](https://nva-studio.store/docs/loading-screen)
+- **Support:** [Discord](https://discord.gg/RpmfNkMaTZ)
+
+© 2026 NVA Studio. All rights reserved except as granted in the [LICENSE](LICENSE).
