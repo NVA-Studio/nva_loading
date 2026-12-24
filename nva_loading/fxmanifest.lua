@@ -8,7 +8,7 @@ lua54 'yes'
 name 'nva_loading'
 author 'NVA Studio'
 description 'Modern FiveM Loading Screen'
-version '1.0.0'
+version '1.0.1'
 
 loadscreen 'html/index.html'
 loadscreen_cursor 'yes'
