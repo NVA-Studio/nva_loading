@@ -1,5 +1,20 @@
 const cfg = typeof LoadingConfig !== 'undefined' ? LoadingConfig : {};
 
+// The screen's own words in the chosen language (see lang.js)
+const words = (typeof LoadingWords !== 'undefined' && LoadingWords[cfg.language]) || null;
+function tr(text, value) {
+    const i = words ? LoadingEnglish.indexOf(text) : -1;
+    const out = i >= 0 ? words[i] : text;
+    return value === undefined ? out : out.replace('%s', () => value);
+}
+if (words) {
+    document.documentElement.lang = cfg.language;
+    document.querySelectorAll('.s-tab').forEach((b, i) => { b.textContent = words[i]; });
+    const hint = document.querySelector('.audio-hint');
+    if (hint) hint.lastChild.textContent = ` ${words[4]}`;
+    document.getElementById('load-status').textContent = words[5];
+}
+
 if (cfg.accentColor) {
     document.documentElement.style.setProperty('--accent', cfg.accentColor);
     document.documentElement.style.setProperty('--accent-soft', `${cfg.accentColor}2b`);
@@ -226,12 +241,12 @@ window.addEventListener('message', (e) => {
     if (d.eventName === 'loadProgress') {
         setProgress((d.loadFraction || 0) * 100);
     } else if (d.eventName === 'startInitFunctionOrder') {
-        setProgress(null, `Initializing ${d.type || 'core'} systems...`);
+        setProgress(null, tr('Initializing %s systems...', d.type || 'core'));
     } else if (d.eventName === 'initFunctionInvoking') {
-        setProgress(null, `Loading ${d.name || 'resources'}...`);
+        setProgress(null, tr('Loading %s...', d.name || 'resources'));
     } else if (d.eventName === 'startDataFileEntries') {
-        setProgress(null, 'Mounting map & vehicle assets...');
+        setProgress(null, tr('Mounting map & vehicle assets...'));
     } else if (d.eventName === 'performMapLoadFunction') {
-        setProgress(null, 'Streaming world geometry...');
+        setProgress(null, tr('Streaming world geometry...'));
     }
 });

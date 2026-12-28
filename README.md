@@ -39,6 +39,10 @@ A sleek, zero-dependency FiveM loading screen styled to match the **NVA Studio**
 
 ---
 
+## Languages
+
+The screen's own words (tab names, mute hint, loading messages) come in English, Spanish, Portuguese, French, German, Italian, Dutch, Polish and Turkish. Set `language` at the top of `html/config.js`, for example `language: "es",`. Your server name, news, rules, team and keys show exactly as you write them in `config.js`.
+
 ## License
 
 **nva_loading is free, but it is not open source.** It's released under the

@@ -1,4 +1,7 @@
 const LoadingConfig = {
+    // Language of the screen's own words: en, es, pt, fr, de, it, nl, pl, tr
+    language: "en",
+
     // Center Hero Branding
     serverName: "NVA Studio",
     serverSub: "Loading Screen",
